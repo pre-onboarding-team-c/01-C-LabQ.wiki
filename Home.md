@@ -1,4 +1,4 @@
-# Open API 분석
+# Open API 필수값
 * KEY(인증키) default 키값 지정
 * TYPE(요청파일타입) default json 지정
 * SERVIE(서비스명) default DrainpipeMonitoringInfo, ListRainfallService 지정
