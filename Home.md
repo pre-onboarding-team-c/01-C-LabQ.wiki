@@ -32,13 +32,13 @@
 # API 설계
 <table>
 <tr>
-    <th>Method</th><th>Endpoint</th><th>기 능</th><th>URL</th>
+    <th>Method</th><th>Endpoint</th><th>기  능</th><th>URL</th>
 </tr>
 <tr>
     <td>GET</td>
-    <td>/drainpipes?gubun={01}&limit={1}&meaYmd={2022063009}&meaYmd2={2022060310}</td>
+    <td>/drainpipes?gubn={01}&limit={1}&meaYmd={2022063009}&meaYmd2={2022060310}</td>
     <td>하수관로 수위 조회</td>
-    <td>http://localhost:8081/drainpipes?gubun=01&limit=1&meaYmd={날짜시간}&meaYmd2={날짜시간}</td>
+    <td>http://localhost:8081/drainpipes?gubn=01&limit=1&meaYmd={날짜시간}&meaYmd2={날짜시간}</td>
 </tr>
 <tr>
     <td>GET</td>
