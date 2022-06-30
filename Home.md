@@ -32,7 +32,7 @@
 # API 설계
 <table>
 <tr>
-    <th>Method</th><th>Endpoint</th><th>기능 내용</th><th>URL</th>
+    <th>Method</th><th>Endpoint</th><th>기 능 설 명</th><th>URL</th>
 </tr>
 <tr>
     <td>GET</td>
