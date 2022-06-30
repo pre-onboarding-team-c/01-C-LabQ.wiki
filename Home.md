@@ -25,7 +25,7 @@
 * GUBN(구분코드), MEA_YMD(측정일자1), MEA_YMD2(측정일자2), 페이지로 하수관로 조회하는 REST API 구현
   - GET /drainpipes?gubn=01&limit=1&meaYmd={MEA_YMD}&meaYmd2={MEA_YMD2}
 * 페이지, GU_NAME(구청명)로 조회하는 REST API 구현
- - GET /rainfalls?limit=1&guName=강남구
+  - GET /rainfalls?limit=1&guName=강남구
 * OpenAPI 문제로 xml 형식 문자열 파악하는 함수 구현
   - json 형식인데 xml 형식으로 넘어오는 경우가 있음
 
